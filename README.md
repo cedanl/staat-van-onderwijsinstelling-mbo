@@ -1,6 +1,8 @@
 # Staat van de Onderwijsinstelling MBO
 <!-- TODO Aslam: nieuwe demovideo slepen -->
 
+> Onderdeel van de projectpagina [Sectorale informatievoorziening](https://github.com/cedanl/sectorale-informatievoorziening).
+
 Zie in één dashboard hoe het je studenten vergaat. Je ziet het studiesucces volgens de Regeling studiesucces mbo, hoeveel studenten instromen en binnen de nominale duur een diploma halen, en wie stapelt, op- of afstroomt, wisselt of uitvalt. Je gebruikt alleen de bestanden die je al van DUO krijgt. Ze blijven op je eigen computer.
 
 Alle cijfers zijn **indicatief, geen oordeel**. Ze laten zien hoe de studiesuccescijfers voor jouw instelling uit zouden vallen, maar het zijn niet de cijfers van de Inspectie.
